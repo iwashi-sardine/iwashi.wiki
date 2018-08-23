@@ -15,6 +15,10 @@
 - 返信(引用したレス)もマウスホバーでポップアップ表示します
 - レス番号をつけます
 
+![](quote_and_reply_popup_quote_before.jpg)
+↓
+![](quote_and_reply_popup_quote_after.jpg)
+
 ## オプションについて
 機能が不要な場合はオプションからオフにしてください。
 
