@@ -25,7 +25,7 @@
 該当スレッドで右クリックして  
 「このスレの通知を停止」を選んでください
 
-![](thread_notification_contextmenu.jpg)
+![](image/thread_notification_contextmenu.jpg)
 
 ## モード
 - 返信
@@ -44,7 +44,7 @@
 ロケーションバーの右横からポップアップを開くことができ  
 そこからスレッド毎の設定を決めることができます。
 
-![](thread_notification_page_action.jpg)
+![](image/thread_notification_page_action.jpg)
 
 各スレッドの初期設定はオプションから変更することができます。
 
