@@ -6,5 +6,6 @@
 - [スレッドホイールリロード](./thread_wheel_reload)
 - [検索フィルター](./search_filter)
 - [画像オンリーモード](./img_only_mode)
+- [スレッドアーカイブ](./thread_archive)
 <!-- - そのほか
   - [レス内URLのリンク有効化](./res_link) -->
