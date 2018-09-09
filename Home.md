@@ -3,7 +3,7 @@
 各機能の使い方は右のメニューから知ることができます。
 
 # インストール
-[AMOからインストール](https://addons.mozilla.org/ja/firefox/addon/%E3%81%84%E3%82%8F%E3%81%97/)できます。
+[AMO(Mozillaのサイト)からインストール](https://addons.mozilla.org/ja/firefox/addon/%E3%81%84%E3%82%8F%E3%81%97/)できます。
 
 # 履歴
 2018/08/19 AMOへテスト版提出&wiki作成
